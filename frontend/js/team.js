@@ -11,31 +11,9 @@ const TEAM = {
   },
   "crew": [
     {
-      "name": "Jayaseelan S",
+      "name": "Kaviyarasan L",
       "nameTa": "",
-      "initials": "JS",
-      "role": "member",
-      "photo": "",
-      "colors": [
-        "#647b61",
-        "#93a88a"
-      ]
-    },
-    {
-      "name": "Infant Vishal S",
-      "nameTa": "",
-      "initials": "IV",
-      "role": "member",
-      "photo": "",
-      "colors": [
-        "#647d88",
-        "#91a9b2"
-      ]
-    },
-    {
-      "name": "Barathi Mohan S",
-      "nameTa": "",
-      "initials": "BM",
+      "initials": "KL",
       "role": "member",
       "photo": "",
       "colors": [
@@ -44,9 +22,9 @@ const TEAM = {
       ]
     },
     {
-      "name": "Vineesh S",
+      "name": "Dinesh Kumar S",
       "nameTa": "",
-      "initials": "VS",
+      "initials": "DS",
       "role": "member",
       "photo": "",
       "colors": [
