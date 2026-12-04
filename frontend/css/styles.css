@@ -160,11 +160,11 @@ header{background:rgba(255,255,255,.78);backdrop-filter:saturate(180%) blur(16px
 .btn{background:var(--green-dark);transition:transform .15s,box-shadow .2s,background .2s}
 .btn:hover{background:var(--green);transform:translateY(-2px);box-shadow:0 8px 20px rgba(31,157,85,.3)}
 .btn.gold{background:linear-gradient(135deg,#ffc933,#ff9f1c);color:#2b1a00}
-.btn.gold:hover{background:linear-gradient(135deg,#ffd45c,#ffae3d);box-shadow:0 8px 22px rgba(255,159,28,.45)}
+.btn.gold:hover{background:#eecd62df}
 .btn.ghost{background:transparent;color:var(--green-dark);border:2px solid var(--green-dark)}
 .btn.ghost:hover{background:var(--green-dark);color:#fff}
-.btn.glass{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(8px)}
-.btn.glass:hover{background:rgba(255,255,255,.32)}
+.btn.glass{background:rgba(43, 101, 21, 0.18);color:#fff;border:1px solid rgba(255,255,255,.5);backdrop-filter:blur(8px)}
+.btn.glass:hover{background:rgba(57, 133, 67, 0.604)}
 .btn.lg{padding:14px 30px;font-size:1rem}
 input,select,textarea{border-radius:14px;background:#fbfdfb;border:1.5px solid #dfe8dc}
 .estimate{background:linear-gradient(135deg,#eafaf0,#fff8e1);border:1.5px solid #bfe6cd;border-style:solid}
