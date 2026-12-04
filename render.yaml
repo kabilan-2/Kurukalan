@@ -7,7 +7,7 @@ services:
     plan: free
     buildCommand: npm ci --omit=dev
     startCommand: npm start
-    autoDeployTrigger: 'off'
+    autoDeployTrigger: 'commit'
     healthCheckPath: /api/me
     envVars:
       - key: NODE_VERSION
